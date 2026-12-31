@@ -41,15 +41,18 @@
 }
 
 /* 뒷면 이미지 위에 글씨가 올라가는 투명 레이어 */
+/* 뒷면 이미지 위에 글씨가 올라가는 투명 레이어 */
 .card-text-overlay {
   position: absolute;
   inset: 0;
-  padding: 30% 10% 10% 10%;
+  padding: 14% 12%; /* 디자인 여백에 맞게 숫자만 조절하세요 */
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center; /* 글씨 묶음을 세로 가운데 배치 (위부터 시작하고 싶으면 flex-start) */
+  gap: 12px; /* To / 인사말 / 본문 / From 사이 간격 */
   color: #2c2623;
   box-sizing: border-box;
+  overflow-y: auto; /* 편지가 아주 길어질 경우 스크롤 가능 */
 }
 
 .card-to {
@@ -59,26 +62,25 @@
 }
 
 .card-greeting {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
-  margin: 6px 0;
+  margin: 0;
 }
 
 .card-message {
-  flex: 1;
-  font-size: 13px;
-  line-height: 1.65;
+  font-size: 15px;
+  line-height: 1.7;
   white-space: pre-wrap;
   word-break: keep-all;
-  overflow-y: auto;
-  margin: 6px 0;
+  margin: 0;
 }
 
 .card-from {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
-  text-align: right;
-  margin: 0;
+  margin: 4px 0 0; /* 멘트 바로 밑 간격 */
+  /* 오른쪽 정렬을 원하시면 아래 줄의 주석을 푸세요 */
+  /* text-align: right; */
 }
 
 /* 앞면 하단 안내 문구 (배경색에 맞게 color 수정 가능) */
