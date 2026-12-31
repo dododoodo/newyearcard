@@ -109,3 +109,27 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+@font-face {
+  font-family: 'ChosunGu';
+  src: url('/fonts/ChosunGu.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 페이지 내 모든 요소와 버튼·입력창까지 강제로 ChosunGu 적용 */
+*,
+*::before,
+*::after {
+  font-family: 'ChosunGu', sans-serif !important;
+}
+
+html,
+body,
+input,
+textarea,
+button,
+select {
+  font-family: 'ChosunGu', sans-serif !important;
+}

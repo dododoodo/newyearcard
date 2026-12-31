@@ -14,7 +14,6 @@ export default function NewYearCard({ toName, fromName, greeting, message }) {
             alt="연하장 앞면 디자인"
             className="card-bg-image"
           />
-          <span className="card-hint">카드를 눌러 뒷면 편지를 확인해 보세요</span>
         </div>
 
         {/* 뒷면: 배경 이미지 위에 편지 글귀만 쏙 올라가는 면 */}

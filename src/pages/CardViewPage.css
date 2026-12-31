@@ -1,0 +1,108 @@
+.view-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #4b3832;
+  font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif;
+  overflow-x: hidden;
+}
+
+.view-state {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4b3832;
+  color: #f4f1ea;
+  font-size: 15px;
+}
+
+/* 상단 아이보리 영역 */
+.view-header {
+  background-color: #f4f1ea;
+  padding: 56px 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  position: relative;
+}
+
+.header-graphic {
+  width: 100%;
+  max-width: 480px;
+  display: block;
+  /* 2027 그래픽 하단이 브라운 경계선에 딱 맞물리게 내려줌 */
+  margin-bottom: -2px;
+}
+
+/* 하단 브라운 영역 */
+.view-main {
+  flex: 1;
+  background-color: #4b3832;
+  position: relative;
+  padding: 36px 20px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.view-container {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.view-copy {
+  width: 100%;
+  color: #e8e2d8;
+  font-size: 13px;
+  line-height: 1.75;
+  margin-bottom: 28px;
+  text-align: left;
+  word-break: keep-all;
+}
+
+.view-copy p {
+  margin: 0;
+}
+
+.view-copy-sub {
+  margin-top: 16px !important;
+}
+
+.view-card-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.view-hint {
+  margin-top: 20px;
+  color: #e8e2d8;
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+
+/* 우측 하단 붉은 하트 */
+.floating-heart {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 96px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@media (max-width: 480px) {
+  .view-header {
+    padding-top: 40px;
+  }
+
+  .floating-heart {
+    width: 72px;
+    right: 12px;
+    bottom: 12px;
+  }
+}
