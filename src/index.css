@@ -133,3 +133,14 @@ button,
 select {
   font-family: 'ChosunGu', sans-serif !important;
 }
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  background-color: #4b3832; /* 전체 배경 브라운으로 통일 */
+}
