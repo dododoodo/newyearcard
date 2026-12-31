@@ -44,11 +44,11 @@
 .card-text-overlay {
   position: absolute;
   inset: 0;
-  padding: 24px 28px; /* 피그마 뒷면 여백에 맞게 숫자 조절 */
+  padding: 30% 10% 10% 10%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  color: #2c2623; /* 배경이 어두우면 #fdf6e7 등 밝은 색으로 변경 */
+  color: #2c2623;
   box-sizing: border-box;
 }
 
